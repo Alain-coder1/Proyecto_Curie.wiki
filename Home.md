@@ -135,9 +135,9 @@ Ejemplos:
 **Equipo 1**
 
 * Alain (Coordinación y Git Master)
-* Ágata (Ingeniería de Datos)
+* Agata (Ingeniería de Datos)
 * Cheyenne (Ingeniería de Datos)
-* Franciscco (Ingeniería de Datos)
+* Fran D. (Ingeniería de Datos)
 * Carolina (Ingeniería de Datos)
 * Lucía P. (Ingeniería de Datos)
 
