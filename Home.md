@@ -25,13 +25,13 @@ Transformar los datos brutos en un informe exploratorio claro que permita la tom
 
 
 **Adelie Penguin (Pygoscelis adeliae)**  
-           152. 
+          
 
 **Gentoo penguin (Pygoscelis papua)**   
-           124. 
+   
 
 **Chinstrap penguin (Pygoscelis antarctica)** 
-           68. 
+  
 
 
 
