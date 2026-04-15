@@ -92,7 +92,33 @@ python main.py
 ## 🚀 8. Evolución del Proyecto
 
 * **Fase 1:** Organización y planificación
+
 * **Fase 2:** Preparación del entorno
+1. Configuración del Entorno de Trabajo:
+
+Aislamiento de dependencias: Creación del entorno virtual .venv para garantizar la reproducibilidad.
+
+Instalación del Stack Técnico: Carga de librerías base mediante el archivo requirements.txt (Pandas, Seaborn, Matplotlib, etc.).
+
+Carga de Datos: Importación del dataset penguins_raw.csv para el inicio del procesamiento.
+
+2. Diagnóstico Inicial (EDA)
+Análisis inicial: Ejecución de métodos .info() y .type() para entender tipos de datos y rangos.
+
+Identificación de Valores Faltantes: Localización de nulos críticos (NaN) en columnas morfológicas y de categorización.
+
+3. Primeras Decisiones de Limpieza
+
+
+Variables Numéricas (Morfología): Se han sustituido los valores NaN en columnas de Culmen Length (mm), Culmen Depth (mm),
+Flipper Length (mm) y Body Mass (g) utilizando la mediana.
+
+Justificación: La mediana es más robusta frente a posibles valores extremos (outliers) que la media en este dataset.
+
+Variable Categórica (Sexo): Los valores nulos en la columna Sex se han etiquetado como "unknown".
+
+Justificación: Evitamos la pérdida de filas valiosas para el análisis físico, manteniendo la trazabilidad de que el dato original no estaba disponible.
+
 * **Fase 3:** Diagnóstico inicial
 * **Fase 4:** Limpieza de datos
 * **Fase 5:** Análisis y visualización
