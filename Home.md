@@ -111,7 +111,7 @@ Ejemplos:
 
 ## 🧠 10. Conclusiones
 
-(Completar al finalizar el análisis)
+
 
 ---
 
