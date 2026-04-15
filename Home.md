@@ -24,11 +24,13 @@ Transformar los datos brutos en un informe exploratorio claro que permita la tom
 ## 🐧 2. Caracterización Biológica y Morfológica
 
 
-**Adelie Penguin (Pygoscelis adeliae) **  
+**Adelie Penguin (Pygoscelis adeliae)**  
            152. 
-**Gentoo penguin (Pygoscelis papua)   **   
+
+**Gentoo penguin (Pygoscelis papua)**   
            124. 
-**Chinstrap penguin (Pygoscelis antarctica) ** 
+
+**Chinstrap penguin (Pygoscelis antarctica)** 
            68. 
 
 
