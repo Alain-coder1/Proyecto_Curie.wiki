@@ -158,5 +158,5 @@ Ejemplos:
 * YData-Profiling
 * Git & GitHub Projects
 
-## 15. Recursos
+## 📋 15. Recursos
 
