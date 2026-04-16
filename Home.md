@@ -197,8 +197,9 @@ Ejemplos:
 
 ---
 
+## Stack tecnico del proyecto
 
-
+---
 
 ## 14. 💻 Lenguaje y entorno
 
