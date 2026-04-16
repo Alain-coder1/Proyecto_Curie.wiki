@@ -50,7 +50,7 @@ Transformar los datos brutos en un informe exploratorio claro que permita la tom
 
 ### Requisitos
 
-* Python 3.11 / 3.12
+* Python 3.11+
 
 ### Instalación
 
