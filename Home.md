@@ -198,32 +198,32 @@ Ejemplos:
 ---
 
 
-## Lenguaje y entorno
+## 14. Lenguaje y entorno
 
-Python 3.11+
-Entorno virtual con venv
-Jupyter Notebook / JupyterLab
+Python 3.11+  
+Entorno virtual con venv  
+Jupyter Notebook / JupyterLab  
 
-## Analisis de datos
+## 15. Analisis de datos
 
-pandas==2.2.3
-numpy==1.26.0
-matplotlib==3.8.4
-seaborn==0.13.2
+pandas==2.2.3   
+numpy==1.26.0   
+matplotlib==3.8.4   
+seaborn==0.13.2    
 
-## Dashboard y visualizacion interactiva
+## 16. Dashboard y visualizacion interactiva
 
-streamlit==1.54.0
-plotly==6.0.1
+streamlit==1.54.0    
+plotly==6.0.1     
 
-## Versionado y gestion de trabajo
+## 17. Versionado y gestion de trabajo
 
-Git
-GitHub
-GitHub Projects (seguimiento de tareas y trazabilidad)
+Git   
+GitHub    
+GitHub Projects (seguimiento de tareas y trazabilidad)    
 
 
-## 📋 15. Recursos
+## 📋 18. Recursos
 
 ```
 Guía Genérica de Conventional Commits
