@@ -200,25 +200,25 @@ Ejemplos:
 
 
 
-## 14. Lenguaje y entorno
+## 14. 💻 Lenguaje y entorno
 
 Python 3.11+  
 Entorno virtual con venv  
 Jupyter Notebook / JupyterLab  
 
-## 15. Analisis de datos
+## 🔍 15. Analisis de datos
 
 pandas==2.2.3   
 numpy==1.26.0   
 matplotlib==3.8.4   
 seaborn==0.13.2    
 
-## 16. Dashboard y visualizacion interactiva
+## 📊 16. Dashboard y visualizacion interactiva
 
 streamlit==1.54.0    
 plotly==6.0.1     
 
-## 17. Versionado y gestion de trabajo
+## 📝 17. Versionado y gestion de trabajo
 
 Git   
 GitHub    
