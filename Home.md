@@ -69,10 +69,23 @@ python main.py
 ## 📂 6. Estructura del Repositorio
 
 ```
+PROYECTO-PINGUINO/
+├── README.md
+├── requirements.txt
+├── .gitignore
+├── app.py
 ├── data/
+│   └── penguins.csv
 ├── notebooks/
-├── roles
-└── README.md
+│   └── proyecto-curie-pinguinos.ipynb
+├── docs/
+│   ├── briefing-empresa-pinguinos.md
+│   ├── ALCANCE-PROYECTO-SCOPE.md
+│   ├── CHECKPOINT-21.md
+│   ├── PACTO-COMPROMISO-EQUIPO.md
+│   └── ARQUITECTURA-BASE.md
+└── src/
+	└── penguins_pipeline_guia.py
 ```
 
 ---
@@ -184,14 +197,31 @@ Ejemplos:
 
 ---
 
-## 🛠️ 14. Stack Tecnológico
 
-* Python 3.11 / 3.12
-* Pandas
-* Seaborn
-* Matplotlib
-* YData-Profiling
-* Git & GitHub Projects
+## Lenguaje y entorno
+
+Python 3.11+
+Entorno virtual con venv
+Jupyter Notebook / JupyterLab
+
+## Analisis de datos
+
+pandas==2.2.3
+numpy==1.26.0
+matplotlib==3.8.4
+seaborn==0.13.2
+
+## Dashboard y visualizacion interactiva
+
+streamlit==1.54.0
+plotly==6.0.1
+
+## Versionado y gestion de trabajo
+
+Git
+GitHub
+GitHub Projects (seguimiento de tareas y trazabilidad)
+
 
 ## 📋 15. Recursos
 
