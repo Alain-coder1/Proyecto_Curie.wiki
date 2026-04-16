@@ -198,7 +198,9 @@ Ejemplos:
 ---
 
 
-## 14. Lenguaje y entorno
+
+
+## 14. Lenguaje y entorno
 
 Python 3.11+  
 Entorno virtual con venv  
