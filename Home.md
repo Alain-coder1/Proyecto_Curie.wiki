@@ -199,8 +199,6 @@ Ejemplos:
 
 ## Stack tecnico del proyecto
 
----
-
 ## 14. 💻 Lenguaje y entorno
 
 Python 3.11+  
