@@ -133,7 +133,18 @@ Identificación de Valores Faltantes: Localización de nulos críticos (NaN) en 
 
 3. Primeras Decisiones de Limpieza:
 ```
-Variables Numéricas (Morfología): Se han sustituido los valores NaN en columnas de Culmen Length (mm), Culmen Depth (mm), Flipper Length (mm) y Body Mass (g) utilizando la mediana.
+🧹 Optimización de Variables
+
+* Objetivo: Reducir el ruido analítico eliminando datos irrelevantes para el análisis (IDs, fechas, números de estudio) e isótopos con alta tasa de nulos.
+
+* Criterio de inclusión: Solo se mantienen variables morfológicas (medidas físicas) y geográficas (islas), alineándose con los objetivos de investigación del briefing.
+
+* Resultado: El dataset pasa de tener solo 7 variables clave, facilitando la interpretación de los gráficos y mejorando el rendimiento del dashboard.
+
+```
+
+```
+Variables Numéricas (Morfología): Se han sustituido los valores NaN en columnas de Culmen Length (mm), Culmen Depth (mm), Flipper Length (mm) y Body Mass (g) utilizando la mediana. En este caso además hemos hecho el cálculo de la mediana de forma independiente para cada especie, ya que morfológicamente son muy diferentes, y así evitamos sesgar los resultados del análisis.
 
 Justificación:La mediana es más robusta frente a posibles valores extremos (outliers) que la media en este dataset.
 ```
