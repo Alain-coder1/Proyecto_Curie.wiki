@@ -1,0 +1,1 @@
+### 🧹 Metodología y limpieza del dataset
