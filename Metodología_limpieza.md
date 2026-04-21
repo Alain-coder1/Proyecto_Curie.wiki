@@ -16,7 +16,7 @@ Se filtró el dataset original penguins_raw.csv para trabajar exclusivamente con
 
 - Corrección de la columna Sex: Se detectaron y corrigieron registros erróneos (sustituyéndolos por 'unknown'.) identificados durante el EDA inicial.
 
-3. Tratamiento de Valores Nulos (Imputación)
+**3. Tratamiento de Valores Nulos (Imputación)**
 Tras analizar la distribución de nulos (2 casos en variables morfológicas, 11 en sexo), el equipo decidió imputar los valores numéricos utilizando la mediana agrupada por especie.
 
 Justificación: Esta técnica evita sesgos biológicos, ya que las medidas de un Gentoo (especie grande) no deben promediarse con las de un Adelie (especie pequeña).
