@@ -12,4 +12,4 @@
 
 ---
 ### 🛠️ Estado del Proyecto
-![Estado](https://img.shields.io/badge/Estado-Finalizado-green)
+![Estado](https://img.shields.io/badge/Estado-En-proceso-orange)
