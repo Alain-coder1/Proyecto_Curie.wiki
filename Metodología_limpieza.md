@@ -1,33 +1,22 @@
-### 🧹 Metodología y limpieza del dataset
+### 🧹 Metodología de Procesamiento de Datos
 
-* **Fase 3:** Diagnóstico inicial (EDA)
+En esta sección detallamos el protocolo de limpieza y normalización seguido para garantizar la integridad estadística del análisis.
 
-```
-Análisis inicial: Ejecución de métodos .info() y .type() para entender tipos de datos y rangos.
+**1. Selección de Variables**
+Se filtró el dataset original penguins_raw.csv para trabajar exclusivamente con las variables críticas para el análisis morfológico y demográfico:
 
-Identificación de Valores Faltantes: Localización de nulos críticos (NaN) en columnas morfológicas y de categorización.
-```
-* **Fase 4:** Limpieza de datos
+- Identificadores: Species, Island, Individual ID.
 
-Primeras Decisiones de Limpieza:
-```
-🧹 Optimización de Variables
+- Métricas Morfológicas: Culmen Length (mm), Culmen Depth (mm), Flipper Length (mm), Body Mass (g).
 
-* Objetivo: Reducir el ruido analítico eliminando datos irrelevantes para el análisis (IDs, fechas, números de estudio) e isótopos con alta tasa de nulos.
+- Demografía: Sex.
 
-* Criterio de inclusión: Solo se mantienen variables morfológicas (medidas físicas) y geográficas (islas), alineándose con los objetivos de investigación del briefing.
+**2. Normalización y Limpieza de Ruido**
+- Simplificación de Especies: Los nombres científicos largos se normalizaron a nombres comunes (Adelie, Chinstrap, Gentoo) para mejorar la legibilidad de las gráficas.
 
-* Resultado: El dataset pasa de tener solo 7 variables clave, facilitando la interpretación de los gráficos y mejorando el rendimiento del dashboard.
+- Corrección de la columna Sex: Se detectaron y corrigieron registros erróneos (sustituyéndolos por 'unknown'.) identificados durante el EDA inicial.
 
-```
+3. Tratamiento de Valores Nulos (Imputación)
+Tras analizar la distribución de nulos (2 casos en variables morfológicas, 11 en sexo), el equipo decidió imputar los valores numéricos utilizando la mediana agrupada por especie.
 
-```
-Variables Numéricas (Morfología): Se han sustituido los valores NaN en columnas de Culmen Length (mm), Culmen Depth (mm), Flipper Length (mm) y Body Mass (g) utilizando la mediana. En este caso además hemos hecho el cálculo de la mediana de forma independiente para cada especie, ya que morfológicamente son muy diferentes, y así evitamos sesgar los resultados del análisis.
-
-Justificación:La mediana es más robusta frente a posibles valores extremos (outliers) que la media en este dataset.
-```
-```
-Variable Categórica (Sexo): Los valores nulos en la columna Sex se han etiquetado como "unknown".
-
-Justificación: Evitamos la pérdida de filas valiosas para el análisis físico, manteniendo la trazabilidad de que el dato original no estaba disponible.
-```
+Justificación: Esta técnica evita sesgos biológicos, ya que las medidas de un Gentoo (especie grande) no deben promediarse con las de un Adelie (especie pequeña).
