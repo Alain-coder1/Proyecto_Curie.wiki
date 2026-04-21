@@ -1,8 +1,9 @@
 ### 📖 Navegación
 * [[🏠 Inicio|01-Home]]
-* [[🧹 Metodología y Limpieza|02-Metodologia-y-Limpieza]]
+* [[👥 Gestión del Equipo|02-Gestion_del_Equipo]]
+* [[🧹 Metodología y Limpieza|03-Metodologia_Limpieza]]
 * [[📊 Análisis y Hallazgos|03-Analisis-y-Hallazgos]]
-* [[👥 Gestión del Equipo|04-Gestion-del-Equipo]]
+* 
 
 ---
 
