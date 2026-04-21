@@ -1,10 +1,19 @@
-# 🧪 Proyecto Curie – Wiki
+# 🧪 Proyecto Curie - Análisis EDA: Palmer Penguins 🐧 - Wiki
 
 ## 🏠 Home
 
-Bienvenido al proyecto **Proyecto Curie: Análisis de Poblaciones de Pingüinos 🐧**.
+Bienvenidos a la documentación oficial del Equipo 1. Este proyecto realiza un Análisis Exploratorio de Datos (EDA) profundo sobre la población de pingüinos en el Archipiélago Palmer (Antártida), centrándose en la morfología y distribución de tres especies clave: Adelie, Chinstrap y Gentoo.
 
-Este proyecto consiste en un Análisis Exploratorio de Datos (EDA) sobre el dataset Palmer Penguins, realizado para la Organización de Investigación Biográfica Polar.
+👥 Equipo 1
+
+Integrante | Rol
+:---|:---|
+Alain | (Coordinador)
+Agata | (Data Cleaning)
+Lucia P| (EDA Visual)
+Fran | (EDA Estadístico)
+Carolina | (Documentación)
+Cheyenne | (Despliegue/Streamlit)
 
 ---
 
@@ -22,7 +31,7 @@ Transformar los datos brutos en un informe exploratorio claro que permita la tom
 
 ---
 
-## 🐧 2. Caracterización Biológica y Morfológica
+## 🐧 2. Caracterización Morfológica y geográfica de las siguientes especie
 
 
 **Adelie Penguin (Pygoscelis adeliae)**  
@@ -90,88 +99,34 @@ PROYECTO-CURIE/
 
 ---
 
+## Stack técnico del proyecto
 
----
-
-## 📊 9. Visualizaciones
-
-Herramientas:
-
-* Seaborn
-* Matplotlib
-* Plotly
-
-Ejemplos:
-
-* Distribución de porcentaje de ejemplares muestreados por especie (Piechart)
-* Comparativas entre variables (Tamaño de la aleta por especie, Masa corporal por especie y sexo, características del pico para cada especie)
-* Detección de outliers (únicamente en boxplot de Masa corporal por especie y sexo)
-
----
-
-## 🧠 10. Conclusiones
-
-
-
-
----
-
-## 🚧 11. Limitaciones
-
-* Posibles sesgos en el muestreo
-* Datos incompletos
-
----
-
-## 🔮 12. Próximos pasos
-
-* Mejorar calidad de datos
-* Ampliar dataset
-* Automatizar análisis
-
----
-
-## 👥 13. Equipo
-
-**Equipo 1**
-
-* Alain (Coordinación y Git Master)
-* Agata (Ingeniería de Datos)
-* Cheyenne (Ingeniería de Datos)
-* Fran D. (Ingeniería de Datos)
-* Carolina (Ingeniería de Datos)
-* Lucía P. (Ingeniería de Datos)
-
----
-
-## Stack tecnico del proyecto
-
-## 14. 💻 Lenguaje y entorno
+## 6. 💻 Lenguaje y entorno
 
 Python 3.11+  
 Entorno virtual con venv  
 Jupyter Notebook / JupyterLab  
 
-## 🔍 15. Analisis de datos
+## 🔍 7. Análisis de datos
 
 pandas==2.2.3   
 numpy==1.26.0   
 matplotlib==3.8.4   
 seaborn==0.13.2    
 
-## 📊 16. Dashboard y visualizacion interactiva
+## 📊 8. Dashboard y visualización interactiva
 
 streamlit==1.54.0    
 plotly==6.0.1     
 
-## 📝 17. Versionado y gestion de trabajo
+## 📝 9. Versionado y gestión de trabajo
 
 Git   
 GitHub    
 GitHub Projects (seguimiento de tareas y trazabilidad)    
 
 
-## 📋 18. Recursos
+## 📋 10. Recursos
 
 ```
 Guía Genérica de Conventional Commits
