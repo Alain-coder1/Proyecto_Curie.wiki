@@ -1,14 +1,15 @@
 ### 📋 Gestión del Proyecto Curie
 
-"Reparto de Roles y Tareas"
-Integrante | Rol Principal | Tareas Asignadas
--- | -- | --
-Alain | Coordinador | Gestión de GitHub, Revisión de Código, Integración.
-Agata | Data Cleaner | Carga de datos, Imputación de nulos, Limpieza de variables.
-Lucia P. | EDA Visual | Creación de scatterplots, boxplots y correlaciones.
-Fran | EDA Estadístico | Análisis de medias, medianas y distribuciones.
-Carolina  | Documentación | Redacción de Wiki, README y Conclusiones.
-Cheyenne  | Streamlit / Deploy | Creación del Dashboard interactivo y despliegue en la nube.
+### 👥 Equipo 1: Roles y Responsabilidades
+
+| Integrante | Rol Principal | Tareas Clave |
+| :--- | :--- | :--- |
+| **Alain** | 👑 Coordinador | Gestión de GitHub y revisión técnica |
+| **Agata** | 🧹 Data Cleaning | Imputación de nulos y preprocesamiento |
+| **Lucia P** | 📊 EDA Visual | Diseño de visualizaciones y gráficas |
+| **Fran** | 📈 EDA Estadístico | Análisis de tendencias y distribuciones |
+| **Carolina** | 📝 Documentación | Redacción de la Wiki y conclusiones |
+| **Cheyenne** | 🚀 Despliegue | Desarrollo y hosting de la App Streamlit |
 
 ### 🔎 Control de Evidencias (Cronograma de Commits)
 Semana 1: Setup del repositorio y carga de datos RAW.
