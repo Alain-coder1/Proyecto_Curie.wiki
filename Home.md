@@ -31,20 +31,7 @@ Transformar los datos brutos en un informe exploratorio claro que permita la tom
 
 ---
 
-## 🐧 2. Caracterización Morfológica y geográfica de las siguientes especie
-
-
-**Adelie Penguin (Pygoscelis adeliae)**  
-          
-
-**Gentoo penguin (Pygoscelis papua)**   
-   
-
-**Chinstrap penguin (Pygoscelis antarctica)** 
-  
----
-
-## ⚙️ 3. Setup e Instalación
+## ⚙️ 2. Setup e Instalación
 
 ### Requisitos
 
@@ -64,7 +51,7 @@ python main.py
 
 ---
 
-## 📂 4. Estructura del Repositorio
+## 📂 3. Estructura del Repositorio
 
 ```
 PROYECTO-CURIE/
@@ -82,7 +69,7 @@ PROYECTO-CURIE/
 
 ---
 
-## 🔄 5. Workflow de Git
+## 🔄 4. Workflow de Git
 
 ### Ramas
 
@@ -101,28 +88,28 @@ PROYECTO-CURIE/
 
 ## Stack técnico del proyecto
 
-## 6. 💻 Lenguaje y entorno
+## 5. 💻 Lenguaje y entorno
 
 Python 3.11+  
 Entorno virtual con venv  
 Jupyter Notebook / JupyterLab  
 
-## 🔍 7. Análisis de datos
+## 🔍 6. Análisis de datos
 
 pandas==2.2.3   
 numpy==1.26.0   
 matplotlib==3.8.4   
 seaborn==0.13.2    
 
-## 📊 8. Dashboard y visualización interactiva
+## 📊 7. Dashboard y visualización interactiva
 
 streamlit==1.54.0    
 plotly==6.0.1     
 
-## 📝 9. Versionado y gestión de trabajo
+## 📝 8. Versionado y gestión de trabajo
 
 Git   
 GitHub    
 GitHub Projects (seguimiento de tareas y trazabilidad)    
 
-
+---
