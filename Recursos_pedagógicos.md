@@ -1,7 +1,4 @@
-### 📚 Recursos que facilitarán la reproducción del proyecto a estudiantes o principiantes en el uso de Git/GitHub:
-
-## 📋 Recursos
-
+## 📋 Recursos que facilitarán la reproducción del proyecto a estudiantes o principiantes en el uso de Git/GitHub:
 
 **1. Guía Genérica de Conventional Commits**
 
