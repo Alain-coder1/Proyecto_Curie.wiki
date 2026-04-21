@@ -155,8 +155,9 @@ Justificación: Evitamos la pérdida de filas valiosas para el análisis físico
 ```
 
 * **Fase 5:** Análisis y visualización
+Durante esta fase nos hemos centrado en analizar cómo se comportan las distintas variables mediante la realización del análisis univariado, análisis bivariado y finalmente una visualización final que engloba los cuatro gráficos que nos resultan más representativos para posteriormente extraer las conclusiones de nuestro estudio. Hemos utilizado distintos tipos de gráficos (histograma, scatterplot, boxplot, y piechart) 
 * **Fase 6:** Conclusiones
-
+En esta última fase del estudio hemos extraído las conclusiones finales y resumido los 5 hallazgos principales detectados a través del estudio del dataset, centrándonos únicamente en el alcance del scope indicado por el cliente al inicio del proyecto.
 ---
 
 ## 📊 9. Visualizaciones
@@ -165,16 +166,18 @@ Herramientas:
 
 * Seaborn
 * Matplotlib
+* Plotly
 
 Ejemplos:
 
-* Distribuciones por especie
-* Comparativas entre variables
-* Detección de outliers
+* Distribución de porcentaje de ejemplares muestreados por especie (Piechart)
+* Comparativas entre variables (Tamaño de la aleta por especie, Masa corporal por especie y sexo, características del pico para cada especie)
+* Detección de outliers (únicamente en boxplot de Masa corporal por especie y sexo)
 
 ---
 
 ## 🧠 10. Conclusiones
+
 
 
 
