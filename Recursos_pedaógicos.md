@@ -1,1 +1,0 @@
-### 📚 Recursos que facilitarán la reproducción del proyecto a estudiantes o principiantes en el uso de Git/GitHub:
