@@ -16,6 +16,7 @@ Transformar los datos brutos en un informe exploratorio claro que permita la tom
 **Objetivos específicos:**
 
 * Identificar patrones morfológicos entre especies
+* Identificar patrones en la distribución geográfica
 * Evaluar la calidad de los datos
 
 
@@ -50,7 +51,7 @@ Transformar los datos brutos en un informe exploratorio claro que permita la tom
 
 ### Requisitos
 
-* Python 3.11+
+* Python 3.11 / 3.12
 
 ### Instalación
 
@@ -69,22 +70,16 @@ python main.py
 ## 📂 6. Estructura del Repositorio
 
 ```
-PROYECTO-PINGUINO/
+PROYECTO-CURIE/
 ├── README.md
 ├── requirements.txt
 ├── .gitignore
 ├── app.py
 ├── data/
-│   └── penguins.csv
-├── notebooks/
-│   └── proyecto-curie-pinguinos.ipynb
-├── docs/
-│   ├── briefing-empresa-pinguinos.md
-│   ├── ALCANCE-PROYECTO-SCOPE.md
-│   ├── CHECKPOINT-21.md
-│   ├── PACTO-COMPROMISO-EQUIPO.md
-│   └── ARQUITECTURA-BASE.md
-└── src/
+│   └── penguins_raw.csv
+├── notebook/
+│   └── proyecto-curie-penguins.ipynb
+├─── src/
 	└── penguins_pipeline_guia.py
 ```
 
