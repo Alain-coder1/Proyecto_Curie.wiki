@@ -113,3 +113,8 @@ GitHub
 GitHub Projects (seguimiento de tareas y trazabilidad)    
 
 ---
+
+## 🧭 9. Referencias
+
+Información adaptada de https://github.com/allisonhorst/palmerpenguins
+Artwork by @allison_horst
