@@ -99,15 +99,16 @@ Jupyter Notebook / JupyterLab
 pandas==2.2.3   
 numpy==1.26.0   
 matplotlib==3.8.4   
-seaborn==0.13.2    
+seaborn==0.13.2   
+scikit-learn==1.8.0 
 
 ## 📊 7. Dashboard y visualización interactiva
 
 streamlit==1.54.0    
 plotly==6.0.1    
-folium==0.20.0
-streamlit-folium==0.27.1
-Pillow==12.2.0 
+folium==0.20.0 
+streamlit-folium==0.27.1 
+Pillow==12.2.0  
 
 ## 📝 8. Versionado y gestión de trabajo
 
