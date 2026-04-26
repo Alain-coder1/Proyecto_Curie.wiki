@@ -104,7 +104,10 @@ seaborn==0.13.2
 ## 📊 7. Dashboard y visualización interactiva
 
 streamlit==1.54.0    
-plotly==6.0.1     
+plotly==6.0.1    
+folium==0.20.0
+streamlit-folium==0.27.1
+Pillow==12.2.0 
 
 ## 📝 8. Versionado y gestión de trabajo
 
