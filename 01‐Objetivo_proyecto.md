@@ -106,9 +106,9 @@ scikit-learn==1.8.0
 
 streamlit==1.54.0    
 plotly==6.0.1    
-folium==0.20.0 
-streamlit-folium==0.27.1 
-Pillow==12.2.0  
+folium==0.20.0     
+streamlit-folium==0.27.1     
+Pillow==12.2.0      
 
 ## 📝 8. Versionado y gestión de trabajo
 
