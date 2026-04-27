@@ -56,6 +56,7 @@ python main.py
 ```
 PROYECTO-CURIE/
 ├── README.md
+├── .devcontainer
 ├── requirements.txt
 ├── .gitignore
 ├── app.py
